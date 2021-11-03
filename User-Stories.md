@@ -50,9 +50,11 @@
           * If any errors occur, I want to the page to display the errors within the transaction div so I can correct them and complete my transaction.
 
 ### Limit Orders
-A limit order is a type of order to purchase or sell securities at a specified price or better. 
+_A limit order is a type of order to purchase or sell securities at a specified price or better. _
 
 A limit order sets a limit that a security can be bought at. With a buy limit order, the security will only be purchased at the user desired limit, **or lower**. 
 
 With a sell limit order, the security will only be purchased at the user desired limit, **or higher**.
-* As an authenticated user I want to be able to create limit orders on stocks from the individual stock page. A limit order dropdown will be available on the transaction div in order to create the pending order.
+
+* As an authenticated user I want to be able to create limit orders on stocks from the individual stock page. A limit order dropdown will be available on the transaction div to the right of the stock graph in order to create the pending order.
+
