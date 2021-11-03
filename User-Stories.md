@@ -37,3 +37,14 @@
             * I want the website to remove my log in session.
         * If I log out unsuccessfully
             * I want the website to display the log out errors so I can try again.
+
+## Stocks (Buy, Sell, Limit Order)
+### Buying Stocks
+* As an authenticated user I want to be able to **purchase** shares of a stock from the individual stock page.
+     * On the right side of the stock page, I want to be able to select how many shares I will be purchasing in the transaction div and click a submit button to execute the order.
+          * If any errors occur, I want to the page to display the errors within the transaction div so I can correct them and complete my transaction.
+
+### Selling Stocks
+* As an authenticated user I want to be able to **sell** shares of a stock from the individual stock page.
+     * On the right side of the stock page, I want to be able to select how many shares I will be selling in the transaction div and click a submit button to execute the order.
+          * If any errors occur, I want to the page to display the errors within the transaction div so I can correct them and complete my transaction.
