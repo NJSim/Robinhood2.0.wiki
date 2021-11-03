@@ -76,8 +76,8 @@ _A limit order is a type of order to purchase or sell securities at a specified 
 
 ## Stock Watch Lists
 * From the dashboard (authenticated home page), on the right hand side of my portfolio graph, I will be able to view my custom stock watch lists, which contain stocks that I inserted into the lists, in order to monitor stocks I am interested in or have stake in.
-* I will be able to create a new watch list by clicking on the *'+'* icon in the top right corner of the watchlist div.
-* I will be able to edit or delete a watch list by clicking on the *...* icon that appears when I hover over it.
+* I will be able to create a new watch list by clicking on the **'+'** icon in the top right corner of the watchlist div.
+* I will be able to edit or delete a watch list by clicking on the **'...'** icon that appears when I hover over it.
 * I will be able toggle the view of the contents in my watch list my clicking on the watch list title within the watch list div.
 
 ## Search
