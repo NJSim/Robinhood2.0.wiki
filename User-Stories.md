@@ -48,3 +48,6 @@
 * As an authenticated user I want to be able to **sell** shares of a stock from the individual stock page.
      * On the right side of the stock page, I want to be able to select how many shares I will be selling in the transaction div and click a submit button to execute the order.
           * If any errors occur, I want to the page to display the errors within the transaction div so I can correct them and complete my transaction.
+
+### Limit Orders
+* As an authenticated user I want to be able to create limit orders on stocks from the in 
