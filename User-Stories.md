@@ -46,7 +46,7 @@
 
 ## Stocks (Individual View)
 * From the search bar or from my watch list, I will be able to click on a stock symbol and go to its individual page in order to view the stock details.
-* On an individual stock page, I will be able to a graph which will give me past week or month history in order to view how a company's stock is performing.
+* On an individual stock page, I will be able to view a graph which will give me past week or month history in order to view how a company's stock is performing.
      * In the top left corner of the graph, the current dollar amount will be shown which can change as my mouse scrolls over different points in time on the graph.
      * In the bottom left corner of the graph, I will be able to toggle between past week and past month data in order to change the stock performance perspective.
 * Below the stock's graph will be a div containing company details (stock volume, # of employees, headquarters location, and CEO).
