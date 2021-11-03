@@ -37,6 +37,20 @@
             * I want the website to remove my log in session.
         * If I log out unsuccessfully
             * I want the website to display the log out errors so I can try again.
+## Portfolio
+* As an authenticated user, I want to be able to view my personal portfolio on the dashboard in order to monitor my assets. 
+     * My portfolio will contain a graph which will give me past week or month history of my portfolio health in order to know where my overall profits/losses stand.
+          * In the top left corner of the graph, the current dollar amount will be shown which can change as my mouse scrolls over different points in time on the graph.
+          * In the bottom left corner of the graph, I will be able to toggle between past week and past month data in order to change my portfolio perspective.
+     * Below my portfolio will be a clickable div which will drop down and display each individual security I own. Each row will display my purchase price, the current price, and my current P/L (profit/loss).
+
+## Stocks (Individual View)
+* From the search bar or from my watch list, I will be able to click on a stock symbol and go to its individual page in order to view the stock details.
+* On an individual stock page, I will be able to a graph which will give me past week or month history in order to view how a company's stock is performing.
+     * In the top left corner of the graph, the current dollar amount will be shown which can change as my mouse scrolls over different points in time on the graph.
+     * In the bottom left corner of the graph, I will be able to toggle between past week and past month data in order to change the stock performance perspective.
+* Below the stock's graph will be a div containing company details (stock volume, # of employees, headquarters location, and CEO).
+* To the right of the stock graph will be a transaction div where I can create market orders (immediate) or limit orders (pending based on limit price).
 
 ## Stocks (Buy, Sell, Limit Order)
 ### Buying Stocks
@@ -58,6 +72,14 @@ _A limit order is a type of order to purchase or sell securities at a specified 
 
 * As an authenticated user I want to be able to create limit orders on stocks from the individual stock page. A limit order dropdown will be available on the transaction div to the right of the stock graph in order to create the pending order. 
 * Within the limit order dropdown I will be able to select my order type (Buy/Sell) and the specified limit amount. Once placed, the order should populate on my **_Orders_** page for me to view. 
-     * I want to be able to edit or delete my limit orders from **_Orders_** page in order to change my desired order type or limit. 
+     * I will to be able to edit or delete my limit orders from **_Orders_** page in order to change my desired order type or limit. 
 
+## Stock Watch Lists
+* From the dashboard (authenticated home page), on the right hand side of my portfolio graph, I will be able to view my custom stock watch lists, which contain stocks that I inserted into the lists, in order to monitor stocks I am interested in or have stake in.
+* I will be able to create a new watch list by clicking on the *'+'* icon in the top right corner of the watchlist div.
+* I will be able to edit or delete a watch list by clicking on the *...* icon that appears when I hover over it.
+* I will be able toggle the view of the contents in my watch list my clicking on the watch list title within the watch list div.
 
+## Search
+* As an authenticated user, the permanent header on the webpage will contain a search box where I can enter company names or ticker symbols in order to search and find a stock. 
+* I will be able to click on a search result to redirect me to the individual stock page.
