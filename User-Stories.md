@@ -33,7 +33,7 @@
 * As an authenticated user I want to be able to log out of my account so I can protect my account's privacy.
     * When I click the log out button
         * If I log out successfully
-            * I want the website to redirect me to the **home page**.
+            * I want the website to redirect me to the **splash page**.
             * I want the website to remove my log in session.
         * If I log out unsuccessfully
             * I want the website to display the log out errors so I can try again.
