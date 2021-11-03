@@ -56,6 +56,8 @@ _A limit order is a type of order to purchase or sell securities at a specified 
 
 > _With a sell limit order, the security will only be purchased at the user desired limit, **or higher**._
 
-* As an authenticated user I want to be able to create limit orders on stocks from the individual stock page. A limit order dropdown will be available on the transaction div to the right of the stock graph in order to create the pending order.
+* As an authenticated user I want to be able to create limit orders on stocks from the individual stock page. A limit order dropdown will be available on the transaction div to the right of the stock graph in order to create the pending order. 
+* Within the limit order dropdown I will be able to select my order type (Buy/Sell) and the specified limit amount. Once placed, the order should populate on my **_Orders_** page for me to view. 
      * I want to be able to edit or delete my limit orders from **_Orders_** page in order to change my desired order type or limit. 
+
 
