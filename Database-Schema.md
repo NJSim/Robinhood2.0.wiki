@@ -38,7 +38,7 @@
 
 * `userId` references `Users` table
 * `assetId` references `Assets` table
-* `transactionType` determines buy or sell. `0 - Buy`, `1 - Sell`
+* `orderType` determines buy or sell. `0 - Buy`, `1 - Sell`
 
 ## `Watchlist`
 | Column Name    | Data Type   | Details                  |
