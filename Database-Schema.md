@@ -1,4 +1,4 @@
-<a href="https://dbdiagram.io/embed/61441bea825b5b0146066905" target="_blank">Image of Schema</a>
+[Image of Schema](https://dbdiagram.io/embed/61441bea825b5b0146066905)
 
 ## `Users`
 | Column Name    | Data Type   | Details                  |
